@@ -10,7 +10,7 @@ mod tests;
 
 use instructions::*;
 
-declare_id!("CSjzuzfE3dc8D2jiECFvqjiWsxqYP98ixNzMrZ2mv8FY");
+declare_id!("6UA8e51sVRv1LxBwU4XMQrA4G6SRWxsQo48cgMnr1ygk");
 
 /// SentinelAI — On-chain Execution Control Layer for autonomous AI agents.
 ///
